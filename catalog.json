@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "releases": "https://github.com/navigap/navigap-data/releases/download",
+  "packs": [
+    {
+      "place": "sydney",
+      "name": "Sydney",
+      "format": 1,
+      "version": "2026-12-31.1",
+      "files": [
+        {
+          "name": "depths.bin",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/depths.bin",
+          "size": 2116937,
+          "sha256": "aa0f0d61e2504e016f0a5335856ffc9080ffd9da606dc248082befeffce7ef63"
+        },
+        {
+          "name": "depths-light.pmtiles",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/depths-light.pmtiles",
+          "size": 1457132,
+          "sha256": "e41fe5a485953fa30831541da06e6f01b77722412ca893d19d9627c48062eb5c"
+        },
+        {
+          "name": "depths-dark.pmtiles",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/depths-dark.pmtiles",
+          "size": 1457132,
+          "sha256": "eb6cb83f7ff06988072539a833e0c3854f8e7f8bb0a9b8cb687a9d68f68a03bd"
+        },
+        {
+          "name": "lines.pmtiles",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/lines.pmtiles",
+          "size": 581261,
+          "sha256": "5cd4cb5e9c42362e7a4fb59a99be48b85ca21d0de6d47e69b07e0716cf3e051e"
+        },
+        {
+          "name": "marks.json",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/marks.json",
+          "size": 102109,
+          "sha256": "535dc001817870f8dff285cc85f485ae9185f650576b8964f5eba6f5eac357e0"
+        },
+        {
+          "name": "land.pmtiles",
+          "address": "https://github.com/navigap/navigap-data/releases/download/sydney-2026-12-31.1/land.pmtiles",
+          "size": 14155206,
+          "sha256": "f961f10563a122dd0ec6facb4d8d3ea971be2e7fa2917235df09b14c8424bf10"
+        }
+      ]
+    }
+  ]
+}

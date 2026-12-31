@@ -1,0 +1,13 @@
+{
+  "id": "nsw-seabed",
+  "what": "Seabed survey of the coast and the harbours, squares of 5 m",
+  "who": "NSW Government",
+  "address": "https://www.planningportal.nsw.gov.au/opendata/dataset/a40c3e5e-860a-40ab-b54f-47d38c5ca5fd/resource/2ef6c816-04b1-4aa7-9f06-e727b9c0cdd9/download/bathymetrymosaic_marinelidar_mbes.zip",
+  "version": "As downloaded on 2026-12-30, surveys of 2005 to 2018",
+  "downloaded": "2026-12-30",
+  "size": 1686561321,
+  "sha256": "a2cf8b4e8f35e6bf1ddd324e4f8467387bc0063d905f24aa72e1c6eb4917f256",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "unit": "Metres from average sea level (AHD)"
+}

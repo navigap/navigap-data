@@ -1,0 +1,108 @@
+{
+  "place": "sydney",
+  "name": "Sydney",
+  "format": 1,
+  "version": "2026-12-31.1",
+  "unit": "Metres below the lowest tide",
+  "madeBy": "05d0819cb8f71f788519c154b4d3e0a259d424d5",
+  "files": [
+    {
+      "name": "depths.bin",
+      "size": 2116937,
+      "sha256": "aa0f0d61e2504e016f0a5335856ffc9080ffd9da606dc248082befeffce7ef63",
+      "madeOf": [
+        "nsw-seabed",
+        "harbour-2016",
+        "ausbathytopo-2026"
+      ]
+    },
+    {
+      "name": "depths-light.pmtiles",
+      "size": 1457132,
+      "sha256": "e41fe5a485953fa30831541da06e6f01b77722412ca893d19d9627c48062eb5c",
+      "madeOf": [
+        "nsw-seabed",
+        "harbour-2016",
+        "ausbathytopo-2026"
+      ]
+    },
+    {
+      "name": "depths-dark.pmtiles",
+      "size": 1457132,
+      "sha256": "eb6cb83f7ff06988072539a833e0c3854f8e7f8bb0a9b8cb687a9d68f68a03bd",
+      "madeOf": [
+        "nsw-seabed",
+        "harbour-2016",
+        "ausbathytopo-2026"
+      ]
+    },
+    {
+      "name": "lines.pmtiles",
+      "size": 581261,
+      "sha256": "5cd4cb5e9c42362e7a4fb59a99be48b85ca21d0de6d47e69b07e0716cf3e051e",
+      "madeOf": [
+        "nsw-seabed",
+        "harbour-2016",
+        "ausbathytopo-2026"
+      ]
+    },
+    {
+      "name": "marks.json",
+      "size": 102109,
+      "sha256": "535dc001817870f8dff285cc85f485ae9185f650576b8964f5eba6f5eac357e0",
+      "madeOf": [
+        "openseamap-sydney-20261230"
+      ]
+    },
+    {
+      "name": "land.pmtiles",
+      "size": 14155206,
+      "sha256": "f961f10563a122dd0ec6facb4d8d3ea971be2e7fa2917235df09b14c8424bf10",
+      "madeOf": [
+        "openfreemap-sydney-20261227"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nsw-seabed",
+      "what": "Seabed survey of the coast and the harbours, squares of 5 m",
+      "who": "NSW Government",
+      "address": "https://www.planningportal.nsw.gov.au/opendata/dataset/a40c3e5e-860a-40ab-b54f-47d38c5ca5fd/resource/2ef6c816-04b1-4aa7-9f06-e727b9c0cdd9/download/bathymetrymosaic_marinelidar_mbes.zip",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "harbour-2016",
+      "what": "Grid of Sydney Harbour, squares of 10 m, partly estimated",
+      "who": "Wilson and Power 2018, PANGAEA 885014",
+      "address": "https://store.pangaea.de/Publications/WilsonK_etal_2018/Sydney.zip",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "ausbathytopo-2026",
+      "what": "AusBathyTopo 250 m, the seabed around Australia",
+      "who": "Geoscience Australia",
+      "address": "https://files.ausseabed.gov.au/survey/AusBathyTopo_Australia_2026_250m.zip",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "openseamap-sydney-20261230",
+      "what": "Marks and lights around Sydney",
+      "who": "OpenSeaMap, OpenStreetMap contributors",
+      "address": "https://www.openstreetmap.org",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "id": "openfreemap-sydney-20261227",
+      "what": "Land map around Sydney",
+      "who": "OpenFreeMap, OpenMapTiles, OpenStreetMap contributors",
+      "address": "https://btrfs.openfreemap.com/areas/planet/20261227_080001_pt/tiles.pmtiles",
+      "licence": "ODbL 1.0, design of the layers CC BY 4.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ]
+}

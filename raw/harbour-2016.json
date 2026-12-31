@@ -1,0 +1,13 @@
+{
+  "id": "harbour-2016",
+  "what": "Grid of Sydney Harbour, squares of 10 m, partly estimated",
+  "who": "Wilson and Power 2018, PANGAEA 885014",
+  "address": "https://store.pangaea.de/Publications/WilsonK_etal_2018/Sydney.zip",
+  "version": "doi 10.1594/PANGAEA.885014",
+  "downloaded": "2026-12-30",
+  "size": 35529304,
+  "sha256": "514a968bfce1d1faa04a2ddd2556c87e81f620320813f20c2b3c3a6ceb1216fd",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "unit": "Metres from average sea level (AHD)"
+}

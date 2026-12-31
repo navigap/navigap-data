@@ -1,0 +1,13 @@
+{
+  "id": "openseamap-sydney-20261230",
+  "what": "Marks and lights around Sydney",
+  "who": "OpenSeaMap, OpenStreetMap contributors",
+  "address": "https://www.openstreetmap.org",
+  "version": "2026-12-29T16:01:13Z, asked with Overpass",
+  "downloaded": "2026-12-30",
+  "size": 483438,
+  "sha256": "98d05708fdb1ae74cd99fea02f5e777f5759afb9a400230ed4e2836d998031df",
+  "licence": "ODbL 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "unit": "Degrees (WGS 84), heights in metres"
+}

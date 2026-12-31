@@ -1,0 +1,13 @@
+{
+  "id": "ausbathytopo-2026",
+  "what": "AusBathyTopo 250 m, the seabed around Australia",
+  "who": "Geoscience Australia",
+  "address": "https://files.ausseabed.gov.au/survey/AusBathyTopo_Australia_2026_250m.zip",
+  "version": "2026",
+  "downloaded": "2026-12-31",
+  "size": 2380292468,
+  "sha256": "4f1409ce9edcd451a850611791c300eeb383d905ce48fa1823a9b8ca5e6ddec6",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "unit": "Metres from average sea level (MSL)"
+}
